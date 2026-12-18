@@ -6,11 +6,11 @@ Three small, hand-made display typefaces: **Matter**, **Wicker** and **Linseed**
 
 ## Download
 
-Grab **[Handcrafted-Fonts.zip](../../releases/latest/download/Handcrafted-Fonts.zip)** from the [latest release](../../releases/latest), or pick a single font:
+Grab **[Handcrafted-Fonts.zip](https://github.com/e-c-t-o/Handcrafted-Fonts/releases/latest/download/Handcrafted-Fonts.zip)** from the [latest release](https://github.com/e-c-t-o/Handcrafted-Fonts/releases/latest), or pick a single font:
 
-- [Matter-Regular.ttf](../../releases/latest/download/Matter-Regular.ttf): chunky, blocky caps
-- [Wicker-Regular.ttf](../../releases/latest/download/Wicker-Regular.ttf): thin, angular, woven-looking strokes
-- [Linseed-Regular.ttf](../../releases/latest/download/Linseed-Regular.ttf): rough brush lettering
+- [Matter-Regular.ttf](https://github.com/e-c-t-o/Handcrafted-Fonts/releases/latest/download/Matter-Regular.ttf): chunky, blocky caps
+- [Wicker-Regular.ttf](https://github.com/e-c-t-o/Handcrafted-Fonts/releases/latest/download/Wicker-Regular.ttf): thin, angular, woven-looking strokes
+- [Linseed-Regular.ttf](https://github.com/e-c-t-o/Handcrafted-Fonts/releases/latest/download/Linseed-Regular.ttf): rough brush lettering
 
 The same files are in [`fonts/`](fonts).
 
